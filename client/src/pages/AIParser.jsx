@@ -371,7 +371,7 @@ const AIParser = () => {
   const getFullPdfUrl = () => {
     if (!pdfUrl) return "";
     if (pdfUrl.startsWith("http://") || pdfUrl.startsWith("https://")) return pdfUrl;
-    return `http://localhost:5000${pdfUrl}`;
+    return `https://forma-ai-2.onrender.com${pdfUrl}`;
   };
 
   const openPDF = () => {
